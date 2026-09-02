@@ -111,3 +111,4 @@ document.write("Cities of different countries:<br><br>");
 document.write(cities[0] + "<br>");
 document.write(cities[1] + "<br>");
 document.write(cities[2] + "<br>");
+
